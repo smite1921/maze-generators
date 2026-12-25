@@ -14,7 +14,8 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v6
         with:
-          node-version: "20"
+          # Gatsby 4.0.2's lmdb-store binding fails to compile on Node 20.
+          node-version: "16"
           cache: "npm"
 
       - name: Install dependencies
