@@ -2,6 +2,9 @@
   "name": "maze-generators",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": "24.x"
+  },
   "description": "Maze Generators",
   "author": "Smit Patel",
   "keywords": [
