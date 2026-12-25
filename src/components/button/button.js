@@ -19,7 +19,7 @@ function colorClass(color) {
 export default function Button({ text, color, link, onClick }) {
 
     return(
-        <div className={styles.container}>
+        <div>
             <button onClick={onClick} className={`${styles.button} ${colorClass(color)}`}>{text}</button>
         </div>
     );
